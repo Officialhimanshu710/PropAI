@@ -25,7 +25,7 @@
 
 * **Frontend:** React.js 18, Vite, Tailwind CSS v3
 * **Icons:** Lucide React
-* **LLM Intelligence:** Groq API (`llama3-8b-8192`)
+* **LLM Intelligence:** Groq API (`meta-llama/llama-4-scout-17b-16e-instruct`)
 * **Voice AI:** OmniDimension Web SDK (Native Widget)
 * **Automation & CRM:** n8n Webhooks, Google Sheets API
 
