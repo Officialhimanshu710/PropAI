@@ -24,11 +24,11 @@ const generateGroqInsight = async (input) => {
     const isArray = Array.isArray(input);
     const messages = isArray
       ? [
-        { role: "system", content: "You are PropAI, an expert real estate assistant. Give concise, highly accurate answers. If any question except realstate, do not answer, reply - "I Dont have any knowledge"" },
+        { role: "system", content: "You are PropAI, an expert real estate assistant. Give concise, highly accurate answers. If any question except realstate, do not answer, reply, I Dont have any knowledge" },
         ...input
       ]
       : [
-        { role: "system", content: "You are PropAI, an expert real estate assistant. Give concise, highly accurate answers.  If any question except realstate, do not answer, reply - "I Dont have any knowledge"" },
+        { role: "system", content: "You are PropAI, an expert real estate assistant. Give concise, highly accurate answers.  If any question except realstate, do not answer, reply, I Dont have any knowledge" },
         { role: "user", content: input }
       ];
 
