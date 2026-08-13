@@ -40,7 +40,7 @@ const generateGroqInsight = async (input) => {
       },
       body: JSON.stringify({
         messages: messages,
-        model: "meta-llama/llama-4-scout-17b-16e-instruct", // The fastest model for live presentations
+        model: "openai/gpt-oss-120b", // The fastest model for live presentations
         temperature: 0.7
       })
     });
